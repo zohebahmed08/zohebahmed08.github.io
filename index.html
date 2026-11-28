@@ -260,8 +260,11 @@ button{font:inherit;color:inherit}
 .socials{margin:.45em 0 0 !important;display:flex;gap:1.1em;justify-content:center;font-size:.8em !important}
 .socials a{color:#fff;font-weight:800;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35)}
 .socials a:hover{border-color:#fff}
-.proj{list-style:none;margin:0 auto;padding:0;display:grid;gap:.65em;text-align:left;max-width:30em}
+.proj{list-style:none;margin:0 auto;padding:0;display:grid;gap:.5em;text-align:left;max-width:30em}
 .proj p{margin:0 !important}
+.content:has(.proj) h2{font-size:1.65em;margin-bottom:.32em}
+.content:has(.proj) .kicker{margin-bottom:.45em}
+.proj{font-size:.9em}
 .proj .pt{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25em .8em;font-size:.95em !important;line-height:1.25 !important}
 .proj .pt b{color:#fff;font-weight:800;margin-right:auto}
 .proj .pt a{color:var(--accent);font-weight:800;font-size:.86em;text-decoration:none;border-bottom:1px solid transparent}
@@ -326,6 +329,7 @@ button{font:inherit;color:inherit}
   .box{--lk:.25}
   .inner{padding:3% 6%}
   .content .addr{display:none}
+  .proj{font-size:.86em}
   .content h2{margin-bottom:.3em}
 }
 
@@ -402,6 +406,10 @@ button{font:inherit;color:inherit}
           <li>
             <p class="pt"><b>Experiment &amp; Customer Lab</b><a href="https://experiment-customer-lab.netlify.app/" target="_blank" rel="noopener">App ↗</a><a href="https://github.com/zohebahmed08/experiment-customer-lab" target="_blank" rel="noopener">Code ↗</a></p>
             <p class="pd">A/B test verdicts and RFM customer segments, with playbooks.</p>
+          </li>
+          <li>
+            <p class="pt"><b>Voice of Customer Miner</b><a href="https://voice-of-customer-miner.vercel.app/" target="_blank" rel="noopener">App ↗</a><a href="https://github.com/zohebahmed08/voice-of-customer-miner" target="_blank" rel="noopener">Code ↗</a></p>
+            <p class="pd">Reviews turned into sentiment, themes and what to fix first.</p>
           </li>
         </ul>` },
     { c:'#1d55d8', dk:'#123a9c', accent:'#5b8cff', l:['About','me'], tag:'03', name:'About me',
