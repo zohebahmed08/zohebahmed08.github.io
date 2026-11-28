@@ -260,10 +260,14 @@ button{font:inherit;color:inherit}
 .socials{margin:.45em 0 0 !important;display:flex;gap:1.1em;justify-content:center;font-size:.8em !important}
 .socials a{color:#fff;font-weight:800;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35)}
 .socials a:hover{border-color:#fff}
-.list.work a{display:block;color:inherit;text-decoration:none;padding:.18em .5em;margin:0 -.5em;border-radius:.4em;transition:background .2s}
-.list.work a:hover{background:rgba(255,255,255,.08)}
-.list.work a:focus-visible{outline:2px solid var(--yellow)}
-.list.work i{font-style:normal;color:var(--accent);font-weight:800;margin-left:.2em}
+.proj{list-style:none;margin:0 auto;padding:0;display:grid;gap:.65em;text-align:left;max-width:30em}
+.proj p{margin:0 !important}
+.proj .pt{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25em .8em;font-size:.95em !important;line-height:1.25 !important}
+.proj .pt b{color:#fff;font-weight:800;margin-right:auto}
+.proj .pt a{color:var(--accent);font-weight:800;font-size:.86em;text-decoration:none;border-bottom:1px solid transparent}
+.proj .pt a:hover{border-color:var(--accent)}
+.proj .pt a:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+.proj .pd{font-size:.82em !important;line-height:1.38 !important;color:#aebbd3 !important;margin-top:.15em !important}
 .note{margin-top:.55em !important;font-size:.68em !important;letter-spacing:.14em;text-transform:uppercase;color:#8fa0bf !important;font-weight:700}
 .socials a:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
 .mail:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
@@ -321,7 +325,6 @@ button{font:inherit;color:inherit}
   .depot,.hint{display:none}
   .box{--lk:.25}
   .inner{padding:3% 6%}
-  .list.work span{display:none}
   .content .addr{display:none}
   .content h2{margin-bottom:.3em}
 }
@@ -391,12 +394,16 @@ button{font:inherit;color:inherit}
     { c:'#f26a1f', dk:'#b84a10', l:['The','work'], tag:'02', name:'The work',
       html:`<p class="kicker">02 / SELECTED WORK</p>
         <h2>The <em>work.</em></h2>
-        <ul class="list work">
-          <li><a href="work/pav-bhaji-repositioning.html"><b>Brand repositioning plan</b> <span>· a pav bhaji chain levels up</span> <i>→</i></a></li>
-          <li><a href="work/filter-coffee-gtm.html"><b>Go-to-market playbook</b> <span>· launching a filter-coffee kit</span> <i>→</i></a></li>
-          <li><a href="work/cafe-instagram-audit.html"><b>Campaign audit</b> <span>· a café's Instagram, fixed</span> <i>→</i></a></li>
-        </ul>
-        <p class="note">Concept case studies · tap one to read</p>` },
+        <ul class="proj">
+          <li>
+            <p class="pt"><b>Marketing Spend Optimizer</b><a href="https://marketing-spend-optimizer.vercel.app/" target="_blank" rel="noopener">App ↗</a><a href="https://github.com/zohebahmed08/marketing-spend-optimizer" target="_blank" rel="noopener">Code ↗</a></p>
+            <p class="pd">Attribution models compared, plus a media-mix budget planner.</p>
+          </li>
+          <li>
+            <p class="pt"><b>Experiment &amp; Customer Lab</b><a href="https://experiment-customer-lab.netlify.app/" target="_blank" rel="noopener">App ↗</a><a href="https://github.com/zohebahmed08/experiment-customer-lab" target="_blank" rel="noopener">Code ↗</a></p>
+            <p class="pd">A/B test verdicts and RFM customer segments, with playbooks.</p>
+          </li>
+        </ul>` },
     { c:'#1d55d8', dk:'#123a9c', accent:'#5b8cff', l:['About','me'], tag:'03', name:'About me',
       html:`<p class="kicker">03 / ABOUT ME</p>
         <h2>A little <em>about</em> me.</h2>
@@ -416,7 +423,7 @@ button{font:inherit;color:inherit}
     { c:'#e5322d', dk:'#a91f1b', accent:'#ff5a54', l:['What','I do'], tag:'06', name:'What I do',
       html:`<p class="kicker">06 / WHAT I DO</p>
         <h2>What I <em>do.</em></h2>
-        <ul class="chips"><li>Brand strategy</li><li>Performance marketing</li><li>Marketing analytics</li><li>Content &amp; SEO</li></ul>` },
+        <ul class="chips"><li>Marketing analytics</li><li>A/B testing</li><li>Customer segmentation</li><li>Performance marketing</li><li>Brand strategy</li></ul>` },
     { c:'#2546b8', dk:'#172f80', accent:'#6f8cff', l:['Say','hello'], tag:'07', name:'Say hello',
       html:`<p class="kicker">07 / SAY HELLO</p>
         <h2>Got an <em>idea?</em></h2>
